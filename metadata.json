@@ -1,0 +1,10 @@
+{
+  "name": "PumpApp Inu",
+  "symbol": "AppInu",
+  "description": "PumpApp Inu — the Shiba you can only buy on the Pump.fun APP. Not the terminal. Not Jupiter. The app.",
+  "image": "https://raw.githubusercontent.com/Mokunator/PumpAppInu/main/logo.png",
+  "extensions": {
+    "twitter": "https://x.com/Pumpapp_inu",
+    "website": "https://x.com/Pumpapp_inu"
+  }
+}
